@@ -1,0 +1,20 @@
+.hero {
+  padding: 4rem 2rem;
+  background-color: $color-secundario;
+  text-align: center;
+  margin-bottom: 4rem;
+
+  h1 {
+    color: #ffffff;
+  }
+
+  p {
+    color: #ffffff;
+  }
+
+  &__etiqueta {
+    color: #ffffff;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}

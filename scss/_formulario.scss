@@ -1,0 +1,63 @@
+.seccion--oscura {
+  padding: 3rem 2rem;
+  background-color: $color-secundario;
+
+  h2,
+  p,
+  label,
+  legend {
+    color: $color-texto;
+  }
+
+  fieldset {
+    padding: 1.5rem;
+    border: 2px solid $color-acento;
+  }
+
+  legend {
+    color: $color-texto;
+    font-size: 1.2rem;
+  }
+
+  label {
+    display: block;
+    margin-bottom: .5rem;
+  }
+
+  input {
+    padding: .75rem;
+    border: 1px solid $color-borde;
+  }
+}
+
+.compra-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.formulario {
+  width: 100%;
+}
+
+.formulario fieldset {
+  width: 100%;
+  border: 2px solid $color-acento; // amarillo
+}
+
+
+.formulario label {
+  display: block;
+  color: $color-texto;
+  margin-bottom: .5rem;
+}
+
+.formulario input {
+  width: 100%;
+  display: block;
+  padding: .75rem;
+  background-color: #1a1a1a;
+  border: 1px solid $color-borde;
+  color: $color-texto;
+}

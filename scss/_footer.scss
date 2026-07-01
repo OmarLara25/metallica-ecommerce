@@ -1,0 +1,44 @@
+.footer {
+  padding: 2rem 5%;
+  background-color: $color-secundario;
+  color: #ffffff;
+
+  &__grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+    > div,
+    > nav,
+    > address {
+      flex: 1;
+      min-width: 220px;
+    }
+  }
+
+  &__logo {
+    width: 180px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+  }
+
+  a {
+    color: $color-acento;
+  }
+
+  &__copyright {
+    margin-top: 2rem;
+    text-align: center;
+  }
+}
+
+address {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  font-style: normal;
+}

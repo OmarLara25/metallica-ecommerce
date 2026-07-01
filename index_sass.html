@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tienda y sitio para fans de Metallica">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles_bem.css">
+    <title>Fans de Metallica | Tienda oficial</title>
+</head>
+<body>
+<header class="header">
+    <button class="header__icon-button" type="button" aria-label="Abrir menú">
+        <img src="img/menu-2.svg?v=2" alt="">
+    </button>
+
+    <a class="header__logo" href="index.html" aria-label="Ir al inicio">
+        <img src="img/Metallica_Logo.png" alt="Metallica">
+    </a>
+
+    <a class="header__icon-button" href="#carrito" aria-label="Ir al carrito de compras">
+        <img src="img/shopping-cart.svg?v=2" alt="">
+    </a>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="contenedor">
+            <p class="hero__etiqueta">Tienda para fans</p>
+            <h1>Productos nuevos de Metallica</h1>
+            <p>Conoce nuestra selección de ropa, calzado y accesorios.</p>
+            <a class="boton" href="#productos">Ver productos</a>
+        </div>
+    </section>
+
+    <section class="seccion contenedor" id="productos">
+        <div class="titulo-seccion">
+            <p class="titulo-seccion__etiqueta">Catálogo</p>
+            <h2>Productos destacados</h2>
+        </div>
+
+        <div class="productos-grid">
+            <article class="producto">
+                <img class="producto__imagen" src="img/playera_metallica_amarilla.jpg" alt="Playera amarilla de Metallica">
+                <div class="producto__contenido">
+                    <h3>Playera Metallica 2024 Logo Amarilla</h3>
+                    <p class="producto__precio">$1,000.00</p>
+                    <h4>Tallas disponibles</h4>
+                    <ul class="producto__opciones">
+                        <li>Chica</li>
+                        <li>Mediana</li>
+                        <li>Grande</li>
+                        <li>Extra grande</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="producto">
+                <img class="producto__imagen" src="img/tenis_metallica_amarillo.jpg" alt="Tenis amarillos Metallica modelo M72">
+                <div class="producto__contenido">
+                    <h3>Tenis Modelo M72</h3>
+                    <p class="producto__precio">$2,000.00</p>
+                    <h4>Tallas disponibles</h4>
+                    <ul class="producto__opciones">
+                        <li>25.0</li>
+                        <li>25.5</li>
+                        <li>26.0</li>
+                        <li>27.0</li>
+                        <li>27.5</li>
+                        <li>28.5</li>
+                        <li>29.0</li>
+                    </ul>
+                </div>
+            </article>
+
+            <article class="producto">
+                <img class="producto__imagen" src="img/termo_metallica_rayo.png" alt="Termo negro de Metallica con un rayo">
+                <div class="producto__contenido">
+                    <h3>Termo Metallica</h3>
+                    <p class="producto__precio">$450.00</p>
+                    <p>Termo reutilizable con diseño de la banda.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <section class="seccion seccion--oscura">
+        <div class="contenedor compra-grid">
+            <div>
+                <p class="titulo-seccion__etiqueta">Compra</p>
+                <h2>Solicita tus productos</h2>
+                <p>Déjanos tus datos y nos pondremos en contacto contigo para continuar con tu compra.</p>
+            </div>
+
+            <form class="formulario" action="#" method="post">
+                <fieldset>
+                    <legend>Datos de contacto</legend>
+
+                    <div class="campo">
+                        <label for="nombre">Nombre</label>
+                        <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="correo">Correo electrónico</label>
+                        <input id="correo" name="correo" type="email" autocomplete="email" required>
+                    </div>
+
+                    <button class="boton" type="submit">Enviar datos</button>
+                </fieldset>
+            </form>
+        </div>
+    </section>
+
+    <section class="seccion contenedor" id="noticias">
+        <div class="titulo-seccion">
+            <p class="titulo-seccion__etiqueta">Actualidad</p>
+            <h2>Noticias recientes</h2>
+        </div>
+
+        <div class="noticias-grid">
+            <article class="noticias__item">
+                <h3>¡En 1993! Así fue el primer concierto de Metallica en México</h3>
+                <p>El setlist estuvo lleno de clásicos.</p>
+                <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;"><iframe src="https://geo.dailymotion.com/player.html?video=x8m22j"style="width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden; border:none;"allowfullscreentitle="Dailymotion Video Player"allow="web-share"></iframe></div>
+            </article>
+
+            <article class="noticias__item">
+                <h3>¿Qué canciones tocaron en su primer concierto en México?</h3>
+                <ol class="lista-canciones">
+                    <li>Enter Sandman</li>
+                    <li>Whiplash</li>
+                    <li>Creeping Death</li>
+                    <li>Harvester of Sorrow</li>
+                    <li>Welcome Home (Sanitarium)</li>
+                    <li>Sad But True</li>
+                    <li>Of Wolf and Man</li>
+                    <li>The Unforgiven</li>
+                    <li>Justice Medley</li>
+                    <li>Bass Solo</li>
+                    <li>Through the Never</li>
+                    <li>For Whom the Bell Tolls</li>
+                    <li>Fade to Black</li>
+                    <li>Master of Puppets</li>
+                    <li>Seek &amp; Destroy</li>
+                </ol>
+            </article>
+
+            <article class="noticias__item">
+                <h3>¿Qué bandas abrieron para Metallica en México?</h3>
+                <ul class="bandas">
+                    <li>Greta Van Fleet</li>
+                    <li>Mammoth WVH</li>
+                    <li>Five Finger Death Punch</li>
+                    <li>Ice Nine Kills</li>
+                </ul>
+            </article>
+        </div>
+    </section>
+
+    <section class="seccion multimedia">
+        <div class="contenedor">
+            <div class="titulo-seccion">
+                <p class="titulo-seccion__etiqueta">Multimedia</p>
+                <h2>Escucha y mira a Metallica</h2>
+            </div>
+
+            <div class="multimedia-grid">
+                <article class="multimedia__card">
+                    <h3>Video popular</h3>
+                    <video controls poster="img/metallica-logo.jpg" muted>
+                        <source src="assets/Metallica — Lux Æterna.mp4" type="video/mp4">
+                        Tu navegador no puede reproducir este video.
+                    </video>
+                </article>
+
+                <article class="multimedia__card">
+                    <h3>Canción destacada</h3>
+                    <p>Nothing Else Matters</p>
+                    <audio src="assets/nothing else matters - metallica.mp3" controls>
+                        Tu navegador no puede reproducir este audio.
+                    </audio>
+                </article>
+
+                <article class="multimedia__card">
+                    <h3>Video en YouTube</h3>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/1OeC9CGtWcM?si=lFYFlhUhA-oOZI7G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion contenedor" id="galeria">
+        <div class="titulo-seccion">
+            <p class="titulo-seccion__etiqueta">Galería</p>
+            <h2>Momentos icónicos de Metallica</h2>
+        </div>
+
+        <div class="galeria-grid">
+            <img src="img/MetallicaConcierto.jpg" alt="Metallica en concierto">
+            <img src="img/James_Hetfield_escenario.jpg" alt="James Hetfield en el escenario">
+            <img src="img/Lars_Ulrich.jpg" alt="Lars Ulrich tocando batería">
+            <img src="img/PublicoMetallica.jpg" alt="Público durante concierto de Metallica">
+            <img src="img/Kirk.jpg" alt="Kirk Hammett tocando guitarra">
+            <img src="img/MetallicaM72_27.jpg" alt="Metallica durante la gira M72">
+            <img src="img/MetallicaGira72.jpg" alt="Metallica Gira 72 Seasons">
+            <img src="img/Trujillo.jpg" alt="Trujillo">
+        </div>
+    </section>
+
+    <section class="seccion contenedor" id="carrito">
+        <div class="titulo-seccion">
+            <p class="titulo-seccion__etiqueta">Tu pedido</p>
+            <h2>Carrito de compras</h2>
+        </div>
+
+        <div class="tabla-contenedor">
+            <table>
+                <caption>Productos agregados al carrito</caption>
+                <thead>
+                <tr>
+                    <th scope="col">Producto</th>
+                    <th scope="col">Precio</th>
+                    <th scope="col">Imagen</th>
+                    <th scope="col">Fecha de entrega</th>
+                    <th scope="col">Eliminar</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>Sudadera Metallica M72</td>
+                    <td>$1,500.00</td>
+                    <td>
+                        <img class="carrito__imagen" src="img/sudadera_metallica_72.jpg" alt="Sudadera Metallica M72">
+                    </td>
+                    <td>8 de enero de 2025</td>
+                    <td>
+                        <button class="carrito__boton-eliminar" aria-label="Eliminar producto">
+                            <img class="carrito__icono" src="img/icono_eliminar.png" alt="">
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Sudadera Metallica M72</td>
+                    <td>$1,500.00</td>
+                    <td>
+                        <img class="carrito__imagen" src="img/sudadera_metallica_72.jpg" alt="Sudadera Metallica M72">
+                    </td>
+                    <td>8 de enero de 2025</td>
+                    <td>
+                        <button class="carrito__boton-eliminar" aria-label="Eliminar producto">
+                            <img class="carrito__icono" src="img/icono_eliminar.png" alt="">
+                        </button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Sudadera Metallica M72</td>
+                    <td>$1,500.00</td>
+                    <td>
+                        <img class="carrito__imagen" src="img/sudadera_metallica_72.jpg" alt="Sudadera Metallica M72">
+                    </td>
+                    <td>8 de enero de 2025</td>
+                    <td>
+                        <button class="carrito__boton-eliminar" aria-label="Eliminar producto">
+                            <img class="carrito__icono" src="img/icono_eliminar.png" alt="">
+                        </button>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer__grid">
+        <div>
+            <img class="footer__logo" src="img/metallica-4.svg" alt="Metallica">
+            <p>Sitio creado por un fan con fines educativos.</p>
+        </div>
+
+        <nav aria-label="Navegación del pie de página">
+            <h2>Explorar</h2>
+            <a href="index.html">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#carrito">Carrito</a>
+        </nav>
+
+        <nav aria-label="Redes sociales">
+            <h2>Redes sociales</h2>
+            <a href="https://www.facebook.com/Metallica" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://www.youtube.com/@metallica" target="_blank" rel="noopener noreferrer">YouTube</a>
+        </nav>
+
+        <address>
+            <strong>Contacto</strong>
+            <a href="mailto:webmaster@gmail.com">Omar Lara</a>
+            <span>Insurgentes Sur 553</span>
+            <span>Ciudad de México</span>
+        </address>
+    </div>
+
+    <p class="footer__copyright">Proyecto académico EBAC</p>
+</footer>
+</body>
+</html>
+

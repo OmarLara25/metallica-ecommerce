@@ -1,0 +1,87 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: $color-fondo;
+  color: $color-texto;
+  font-family: $fuente-principal;
+  font-size: clamp(1rem, .95rem + .3vw, 1.125rem);
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  color: #ffffff;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(2rem, 1.5rem + 3vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 1.2rem + 2vw, 2.5rem);
+}
+
+h3 {
+  font-size: clamp(1.2rem, 1rem + 1vw, 1.8rem);
+}
+
+p {
+  margin-bottom: 1rem;
+}
+
+ul,
+ol {
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: .5rem;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+main {
+  width: 88%;
+  max-width: 1100px;
+  margin: 2rem auto;
+}
+
+.contenedor {
+  width: 100%;
+}
+
+.seccion {
+  margin-block: 4rem;
+}
+
+.titulo-seccion {
+  text-align: center;
+  margin-bottom: 2rem;
+
+  &__etiqueta {
+    color: $color-acento;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}
+
+.boton {
+  @include boton;
+}
+
+article,
+aside {
+  @extend %card;
+}

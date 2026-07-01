@@ -1,0 +1,54 @@
+#carrito {
+  position: fixed;
+  top: 100px;
+  right: -50%;
+  width: 650px;
+  height: 100vh;
+  padding: 1.5rem;
+  background-color: $color-superficie;
+  overflow-y: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: $color-superficie;
+}
+
+caption {
+  padding: 1rem;
+  background-color: $color-secundario;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+th,
+td {
+  padding: 1rem;
+  border: 1px solid $color-borde;
+  text-align: center;
+}
+
+th {
+  background-color: $color-acento;
+  color: #111111;
+}
+
+.carrito {
+
+  &__imagen {
+    width: 100px;
+  }
+
+  &__boton-eliminar {
+    padding: 0;
+    background: none;
+    border: none;
+  }
+
+  &__icono {
+    width: 32px;
+    height: 32px;
+  }
+
+}

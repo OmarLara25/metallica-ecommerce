@@ -1,0 +1,23 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@mixin grid($columnas, $gap) {
+  display: grid;
+  grid-template-columns: $columnas;
+  gap: $gap;
+}
+
+@mixin boton {
+  display: inline-block;
+  padding: 1rem 2rem;
+  background-color: $color-acento;
+  color: #111111;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}

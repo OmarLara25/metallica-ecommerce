@@ -174,7 +174,9 @@ main {
 }
 .producto__precio {
   font-weight: 700;
-  color: #f2c300;
+  color: #f2c300; 
+
+
 }
 .producto__opciones {
   display: inline-block;
@@ -358,6 +360,12 @@ address {
   flex-direction: column;
   gap: 0.5rem;
   font-style: normal;
+}
+
+html{
+
+    scroll-behavior: smooth;
+
 }
 
 @media (hover: hover) and (pointer: fine) {

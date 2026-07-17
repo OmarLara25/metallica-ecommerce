@@ -6,6 +6,10 @@
   background-color: $color-secundario;
   border-bottom: 4px solid $color-acento;
 
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
   &__logo {
     justify-self: center;
 
@@ -43,3 +47,31 @@
     }
   }
 }
+
+
+#btnCarrito {
+  position: relative;
+}
+
+
+.badge-carrito {
+  position: absolute;
+
+  top: -8px;
+  right: -8px;
+
+  width: 24px;
+  height: 24px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 50%;
+
+  background-color: $color-acento;
+  color: #111111;
+
+  font-size: .8rem;
+  font-weight: bold;
+} 

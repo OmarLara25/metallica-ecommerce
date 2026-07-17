@@ -79,7 +79,12 @@ main {
 
 .boton {
   @include boton;
+
+   &.toggle{
+        background-color: cadetblue;
+    }
 }
+
 
 article,
 aside {

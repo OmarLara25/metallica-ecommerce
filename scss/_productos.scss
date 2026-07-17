@@ -69,6 +69,8 @@
 
     width: 100%;
 
+    margin-top: auto;
+
     display: flex;
     justify-content: center;
     align-items: center;
@@ -79,6 +81,8 @@
 
     font-size: 1rem;
     font-weight: 700;
+
+    margin-top: 1rem;
 
   }
 
@@ -247,28 +251,28 @@
 }
 
 .producto__boton:disabled,
-.producto__boton:disabled:hover{
+.producto__boton:disabled:hover {
 
-    background-color: #4a4a4a;
+  background-color: #4a4a4a;
 
-    color: #bdbdbd;
+  color: #bdbdbd;
 
-    opacity: 1;
+  opacity: 1;
 
-    cursor: default;
+  cursor: default;
 
-    transform: none;
+  transform: none;
 
-    box-shadow: none;
+  box-shadow: none;
 
-    pointer-events: none;
+  pointer-events: none;
 
 }
 
-.producto__boton:disabled .producto__icono{
+.producto__boton:disabled .producto__icono {
 
-    filter: grayscale(100%);
+  filter: grayscale(100%);
 
-    opacity: .6;
+  opacity: .6;
 
 }

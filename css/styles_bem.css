@@ -224,6 +224,7 @@ main {
 .producto__boton {
   height: 70px;
   width: 100%;
+  margin-top: auto;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -231,6 +232,7 @@ main {
   padding: 0.8rem;
   font-size: 1rem;
   font-weight: 700;
+  margin-top: 1rem;
 }
 .producto__titulo-opcion {
   height: 40px;
@@ -463,6 +465,7 @@ table {
 
 .tabla-contenedor {
   flex: 1;
+  overflow-y: auto;
 }
 
 caption {
@@ -514,6 +517,15 @@ th {
   background-color: #1a1a1a;
   border: 1px solid #444;
   border-radius: 12px;
+}
+
+.carrito__botones {
+  display: flex;
+  gap: 1rem;
+}
+
+.carrito__botones .boton {
+  min-width: 180px;
 }
 
 .carrito__resumen {
